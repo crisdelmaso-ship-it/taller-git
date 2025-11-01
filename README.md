@@ -14,4 +14,8 @@ Su objetivo principal es [explica brevemente qué hace tu proyecto, por ejemplo:
 ## esta es una linea de cambio feature/conflicto
 
 esta linea es una nueva linea de cambio
+ HEAD
 cambio de linea master
+
+cambio de linea
+ feature/conflicto
