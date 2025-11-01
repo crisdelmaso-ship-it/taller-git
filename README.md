@@ -19,3 +19,5 @@ cambio de linea master
 
 cambio de linea
  feature/conflicto
+
+**autor adicional** Cristian Velasquez poveda
